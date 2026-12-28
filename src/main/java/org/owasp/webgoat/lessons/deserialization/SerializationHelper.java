@@ -8,6 +8,7 @@ import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.DataOutputStream;
 import java.io.IOException;
+import java.io.ObjectInputFilter;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.io.Serializable;
@@ -17,12 +18,27 @@ public class SerializationHelper {
 
   private static final char[] hexArray = "0123456789ABCDEF".toCharArray();
 
+  /**
+   * Only the task holder, its timestamp and the JDK proxy that serializes the timestamp may be
+   * created; limits bound the size of the object graph. Strings are not subject to class filtering
+   * (CWE-502).
+   */
+  private static final ObjectInputFilter ALLOW_LIST =
+      ObjectInputFilter.Config.createFilter(
+          "maxdepth=3;maxrefs=16;maxbytes=4096;maxarray=64;"
+              + "org.dummy.insecure.framework.VulnerableTaskHolder;"
+              + "java.time.Ser;java.time.LocalDateTime;!*");
+
   public static Object fromString(String s) throws IOException, ClassNotFoundException {
-    byte[] data = Base64.getDecoder().decode(s);
+    try (ObjectInputStream ois = filteredStream(Base64.getDecoder().decode(s))) {
+      return ois.readObject();
+    }
+  }
+
+  static ObjectInputStream filteredStream(byte[] data) throws IOException {
     ObjectInputStream ois = new ObjectInputStream(new ByteArrayInputStream(data));
-    Object o = ois.readObject();
-    ois.close();
-    return o;
+    ois.setObjectInputFilter(ALLOW_LIST);
+    return ois;
   }
 
   public static String toString(Serializable o) throws IOException {
