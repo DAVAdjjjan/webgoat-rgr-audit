@@ -21,12 +21,18 @@ import org.springframework.web.bind.annotation.RestController;
 @AssignmentHints({"vulnerable.hint"})
 public class VulnerableComponentsLesson implements AssignmentEndpoint {
 
-  @PostMapping("/VulnerableComponents/attack1")
-  public @ResponseBody AttackResult completed(@RequestParam String payload) {
+  static XStream contactParser() {
     XStream xstream = new XStream();
     xstream.setClassLoader(Contact.class.getClassLoader());
     xstream.alias("contact", ContactImpl.class);
+    xstream.allowTypes(new Class[] {ContactImpl.class});
     xstream.ignoreUnknownElements();
+    return xstream;
+  }
+
+  @PostMapping("/VulnerableComponents/attack1")
+  public @ResponseBody AttackResult completed(@RequestParam String payload) {
+    XStream xstream = contactParser();
     Contact contact = null;
 
     try {
