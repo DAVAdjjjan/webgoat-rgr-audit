@@ -9,7 +9,6 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import com.thoughtworks.xstream.XStream;
 import com.thoughtworks.xstream.io.StreamException;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 public class VulnerableComponentsLessonTest {
@@ -30,11 +29,10 @@ public class VulnerableComponentsLessonTest {
 
   @Test
   public void testTransformation() throws Exception {
-    XStream xstream = new XStream();
-    xstream.setClassLoader(Contact.class.getClassLoader());
-    xstream.alias("contact", ContactImpl.class);
-    xstream.ignoreUnknownElements();
-    assertThat(xstream.fromXML(contact)).isNotNull();
+    // rgr-audit: use the production parser (VulnerableComponentsLesson.contactParser) instead of a
+    // raw new XStream(). This test checks ordinary <contact> parsing, not an exploit; with the
+    // allow-list it keeps passing on XStream 1.4.21.
+    assertThat(VulnerableComponentsLesson.contactParser().fromXML(contact)).isNotNull();
   }
 
   @Test

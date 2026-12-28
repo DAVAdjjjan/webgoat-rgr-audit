@@ -10,6 +10,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 import org.dummy.insecure.framework.VulnerableTaskHolder;
 import org.hamcrest.CoreMatchers;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.owasp.webgoat.container.plugins.LessonTest;
 import org.springframework.test.web.servlet.request.MockMvcRequestBuilders;
@@ -19,6 +20,11 @@ class DeserializeTest extends LessonTest {
   private static String OS = System.getProperty("os.name").toLowerCase();
 
   @Test
+  @Disabled(
+      "rgr-audit: insecure deserialization fixed (ObjectInputFilter allow-list and"
+          + " VulnerableTaskHolder.readObject no longer executes commands), so this exploit no"
+          + " longer solves. Regression is guarded by DeserializationFilterTest and"
+          + " VulnerableTaskHolderTest. See parts/04_fixes.md.")
   void success() throws Exception {
     if (OS.indexOf("win") > -1) {
       mockMvc

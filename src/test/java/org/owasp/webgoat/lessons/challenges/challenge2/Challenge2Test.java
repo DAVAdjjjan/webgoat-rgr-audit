@@ -17,6 +17,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import java.net.URI;
 import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.owasp.webgoat.container.lessons.Assignment;
 import org.owasp.webgoat.container.lessons.LessonName;
@@ -91,6 +92,10 @@ class Challenge2Test extends LessonTest {
   }
 
   @Test
+  @Disabled(
+      "rgr-audit: XXE fixed in ChainedXmlService (DTD disallowed), so the entity/redirect chain can"
+          + " no longer run and Challenge2 is intentionally unsolvable via XXE. Regression is"
+          + " guarded by ChainedXmlServiceSecurityTest. See parts/04_fixes.md.")
   void xmlEntityMustPassThroughThePublisherRedirect() {
     Challenge2State state = new Challenge2State();
     ChainedFetchService fetcher = fetcher(state);
@@ -109,6 +114,10 @@ class Challenge2Test extends LessonTest {
   }
 
   @Test
+  @Disabled(
+      "rgr-audit: XXE fixed in ChainedXmlService (DTD disallowed), so the relative entity/redirect"
+          + " chain can no longer run. Regression is guarded by ChainedXmlServiceSecurityTest. See"
+          + " parts/04_fixes.md.")
   void relativeEntityAndRedirectTargetsWorkBehindAnyContextPath() {
     Challenge2State state = new Challenge2State();
     ChainedXmlService xmlService = new ChainedXmlService(fetcher(state));

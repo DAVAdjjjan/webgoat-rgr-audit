@@ -10,6 +10,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import java.nio.file.Path;
 import org.hamcrest.CoreMatchers;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import org.owasp.webgoat.WithWebGoatUser;
@@ -28,6 +29,9 @@ class SimpleXXETest extends LessonTest {
   }
 
   @Test
+  @Disabled(
+      "rgr-audit: XXE fixed in CommentsCache (DTD disallowed), so this exploit no longer solves."
+          + " Regression is guarded by CommentsCacheSecurityTest. See parts/04_fixes.md.")
   void workingAttack() throws Exception {
     // Call with XXE injection
     mockMvc

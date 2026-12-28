@@ -22,6 +22,7 @@ import java.util.List;
 import org.hamcrest.CoreMatchers;
 import org.hamcrest.Matchers;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.owasp.webgoat.WithWebGoatUser;
 import org.owasp.webgoat.container.plugins.LessonTest;
@@ -87,6 +88,10 @@ class BlindSendFileAssignmentTest extends LessonTest {
 
   @Test
   @WithWebGoatUser
+  @Disabled(
+      "rgr-audit: XXE fixed in CommentsCache (DTD disallowed); the blind XXE pipeline this test"
+          + " drives no longer runs. Regression is guarded by CommentsCacheSecurityTest. See"
+          + " parts/04_fixes.md.")
   void simpleXXEShouldNotWork() throws Exception {
     File targetFile = new File(webGoatHomeDirectory, "/XXE/" + "test" + "/secret.txt");
     String content =
@@ -101,6 +106,9 @@ class BlindSendFileAssignmentTest extends LessonTest {
   }
 
   @Test
+  @Disabled(
+      "rgr-audit: XXE fixed in CommentsCache (DTD disallowed), so blind XXE no longer solves."
+          + " Regression is guarded by CommentsCacheSecurityTest. See parts/04_fixes.md.")
   void solve() throws Exception {
     File targetFile = new File(webGoatHomeDirectory, "/XXE/test/secret.txt");
     // Host DTD on WebWolf site
@@ -133,6 +141,10 @@ class BlindSendFileAssignmentTest extends LessonTest {
   }
 
   @Test
+  @Disabled(
+      "rgr-audit: XXE fixed in CommentsCache (DTD disallowed), so the parameter-entity blind XXE no"
+          + " longer solves. Regression is guarded by CommentsCacheSecurityTest. See"
+          + " parts/04_fixes.md.")
   void solveOnlyParamReferenceEntityInExternalDTD() throws Exception {
     File targetFile = new File(webGoatHomeDirectory, "/XXE/test/secret.txt");
     // Host DTD on WebWolf site
