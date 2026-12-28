@@ -13,7 +13,6 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
 import java.util.Map;
-import javax.xml.XMLConstants;
 import javax.xml.stream.XMLInputFactory;
 import javax.xml.stream.XMLStreamException;
 import org.owasp.webgoat.container.users.WebGoatUser;
@@ -60,21 +59,16 @@ public class CommentsCache {
   }
 
   /**
-   * Notice this parse method is not a "trick" to get the XXE working, we need to catch some of the
-   * exception which might happen during when users post message (we want to give feedback track
-   * progress etc). In real life the XmlMapper bean defined above will be used automatically and the
-   * Comment class can be directly used in the controller method (instead of a String)
+   * The comment is received as a String so that parsing errors can be reported back to the lesson.
+   * The parser accepts plain documents only.
    */
-  protected Comment parseXml(String xml, boolean securityEnabled)
-      throws XMLStreamException, JAXBException {
+  protected Comment parseXml(String xml) throws XMLStreamException, JAXBException {
     var jc = JAXBContext.newInstance(Comment.class);
-    var xif = XMLInputFactory.newInstance();
-
-    // TODO fix me disabled for now.
-    if (securityEnabled) {
-      xif.setProperty(XMLConstants.ACCESS_EXTERNAL_DTD, ""); // Compliant
-      xif.setProperty(XMLConstants.ACCESS_EXTERNAL_SCHEMA, ""); // compliant
-    }
+    // The JDK parser is requested explicitly because the jdk.xml.dtd.support property is its own
+    var xif = XMLInputFactory.newDefaultFactory();
+    // A comment never needs a DTD, so any document that declares one is rejected (CWE-611)
+    xif.setProperty("jdk.xml.dtd.support", "deny");
+    xif.setProperty(XMLInputFactory.IS_SUPPORTING_EXTERNAL_ENTITIES, false);
 
     var xsr = xif.createXMLStreamReader(new StringReader(xml));
 
