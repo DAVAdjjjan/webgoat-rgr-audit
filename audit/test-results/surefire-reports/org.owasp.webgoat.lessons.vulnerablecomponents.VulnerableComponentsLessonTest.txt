@@ -1,0 +1,19 @@
+-------------------------------------------------------------------------------
+Test set: org.owasp.webgoat.lessons.vulnerablecomponents.VulnerableComponentsLessonTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.005 s <<< FAILURE! -- in org.owasp.webgoat.lessons.vulnerablecomponents.VulnerableComponentsLessonTest
+org.owasp.webgoat.lessons.vulnerablecomponents.VulnerableComponentsLessonTest.testTransformation -- Time elapsed: 0.001 s <<< ERROR!
+com.thoughtworks.xstream.security.ForbiddenClassException: org.owasp.webgoat.lessons.vulnerablecomponents.ContactImpl
+	at com.thoughtworks.xstream.security.NoTypePermission.allows(NoTypePermission.java:26)
+	at com.thoughtworks.xstream.mapper.SecurityMapper.realClass(SecurityMapper.java:74)
+	at com.thoughtworks.xstream.mapper.MapperWrapper.realClass(MapperWrapper.java:125)
+	at com.thoughtworks.xstream.mapper.CachingMapper.realClass(CachingMapper.java:47)
+	at com.thoughtworks.xstream.core.util.HierarchicalStreams.readClassType(HierarchicalStreams.java:29)
+	at com.thoughtworks.xstream.core.TreeUnmarshaller.start(TreeUnmarshaller.java:135)
+	at com.thoughtworks.xstream.core.AbstractTreeMarshallingStrategy.unmarshal(AbstractTreeMarshallingStrategy.java:32)
+	at com.thoughtworks.xstream.XStream.unmarshal(XStream.java:1468)
+	at com.thoughtworks.xstream.XStream.unmarshal(XStream.java:1445)
+	at com.thoughtworks.xstream.XStream.fromXML(XStream.java:1325)
+	at com.thoughtworks.xstream.XStream.fromXML(XStream.java:1316)
+	at org.owasp.webgoat.lessons.vulnerablecomponents.VulnerableComponentsLessonTest.testTransformation(VulnerableComponentsLessonTest.java:37)
+

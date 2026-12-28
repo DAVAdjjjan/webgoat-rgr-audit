@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: org.owasp.webgoat.lessons.deserialization.DeserializeTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.153 s <<< FAILURE! -- in org.owasp.webgoat.lessons.deserialization.DeserializeTest
+org.owasp.webgoat.lessons.deserialization.DeserializeTest.success -- Time elapsed: 0.031 s <<< FAILURE!
+java.lang.AssertionError: 
+JSON path "$.lessonCompleted"
+Expected: is <true>
+     but: was <false>
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:107)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$0(JsonPathResultMatchers.java:87)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:212)
+	at org.owasp.webgoat.lessons.deserialization.DeserializeTest.success(DeserializeTest.java:41)
+

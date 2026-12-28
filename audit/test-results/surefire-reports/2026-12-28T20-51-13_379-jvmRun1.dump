@@ -1,0 +1,1141 @@
+# Created at 2026-12-28T20:51:31.360
+Exiting self fork JVM. Received SHUTDOWN command from Maven shutdown hook.
+Thread dump before exiting the process (51@a8418313c320):
+"main" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at java.base@25.0.5.1/java.lang.ProcessImpl.waitFor(ProcessImpl.java:438)
+        at app//org.owasp.webgoat.lessons.commandinjection.CommandExecutionService.execute(CommandExecutionService.java:75)
+        at app//org.owasp.webgoat.lessons.commandinjection.CommandExecutionService.execute(CommandExecutionService.java:33)
+        at app//org.owasp.webgoat.lessons.commandinjection.CommandExecutionService.execute(CommandExecutionService.java:26)
+        at app//org.owasp.webgoat.lessons.commandinjection.CommandExecutionServiceTest.shouldStopACommandAndItsChildAtTheTimeout(CommandExecutionServiceTest.java:36)
+        at java.base@25.0.5.1/java.lang.invoke.LambdaForm$DMH/0x000000f001164000.invokeVirtual(LambdaForm$DMH)
+        at java.base@25.0.5.1/java.lang.invoke.LambdaForm$MH/0x000000f001164800.invoke(LambdaForm$MH)
+        at java.base@25.0.5.1/java.lang.invoke.Invokers$Holder.invokeExact_MT(Invokers$Holder)
+        at java.base@25.0.5.1/jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl(DirectMethodHandleAccessor.java:154)
+        at java.base@25.0.5.1/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+        at java.base@25.0.5.1/java.lang.reflect.Method.invoke(Method.java:565)
+        at app//org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:701)
+        at app//org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:502)
+        at app//org.junit.jupiter.engine.support.MethodReflectionUtils.invoke(MethodReflectionUtils.java:45)
+        at app//org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:61)
+        at app//org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:124)
+        at app//org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:163)
+        at app//org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:148)
+        at app//org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+        at app//org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor$$Lambda/0x000000f0010bf198.apply(Unknown Source)
+        at app//org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:123)
+        at app//org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall$$Lambda/0x000000f00115f5e0.apply(Unknown Source)
+        at app//org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:105)
+        at app//org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$$Lambda/0x000000f00115fce0.apply(Unknown Source)
+        at app//org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:99)
+        at app//org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:66)
+        at app//org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:47)
+        at app//org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:39)
+        at app//org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:104)
+        at app//org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:98)
+        at app//org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invokeVoid(InterceptingExecutableInvoker.java:71)
+        at app//org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$0(TestMethodTestDescriptor.java:219)
+        at app//org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor$$Lambda/0x000000f00115f168.execute(Unknown Source)
+        at app//org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+        at app//org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:215)
+        at app//org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:157)
+        at app//org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask$$Lambda/0x000000f001143d18.execute(Unknown Source)
+        at app//org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask$$Lambda/0x000000f001143ae8.invoke(Unknown Source)
+        at app//org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask$$Lambda/0x000000f0011436b0.execute(Unknown Source)
+        at app//org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+        at app//org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService$$Lambda/0x000000f001147910.accept(Unknown Source)
+        at java.base@25.0.5.1/java.util.ArrayList.forEach(ArrayList.java:1604)
+        at app//org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask$$Lambda/0x000000f001143d18.execute(Unknown Source)
+        at app//org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask$$Lambda/0x000000f001143ae8.invoke(Unknown Source)
+        at app//org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask$$Lambda/0x000000f0011436b0.execute(Unknown Source)
+        at app//org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+        at app//org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService$$Lambda/0x000000f001147910.accept(Unknown Source)
+        at java.base@25.0.5.1/java.util.ArrayList.forEach(ArrayList.java:1604)
+        at app//org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask$$Lambda/0x000000f001143d18.execute(Unknown Source)
+        at app//org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask$$Lambda/0x000000f001143ae8.invoke(Unknown Source)
+        at app//org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask$$Lambda/0x000000f0011436b0.execute(Unknown Source)
+        at app//org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+        at app//org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+        at app//org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+        at app//org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+        at app//org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+        at app//org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+        at app//org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+        at app//org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+        at app//org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+        at app//org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+        at app//org.junit.platform.launcher.core.EngineExecutionOrchestrator$$Lambda/0x000000f00112f8b0.accept(Unknown Source)
+        at app//org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+        at app//org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+        at app//org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+        at app//org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+        at app//org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+        at app//org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+        at app//org.junit.platform.launcher.core.InterceptingLauncher$$Lambda/0x000000f00112f208.proceed(Unknown Source)
+        at app//org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+        at app//org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+        at app//org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+        at java.base@25.0.5.1/java.lang.invoke.LambdaForm$DMH/0x000000f0010b4800.invokeInterface(LambdaForm$DMH)
+        at java.base@25.0.5.1/java.lang.invoke.LambdaForm$MH/0x000000f00112dc00.invoke(LambdaForm$MH)
+
+"Reference Handler" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/java.lang.ref.Reference.waitForReferencePendingList(Native Method)
+        at java.base@25.0.5.1/java.lang.ref.Reference.processPendingReferences(Reference.java:246)
+        at java.base@25.0.5.1/java.lang.ref.Reference$ReferenceHandler.run(Reference.java:208)
+
+"Finalizer" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/java.lang.Object.wait0(Native Method)
+        at java.base@25.0.5.1/java.lang.Object.wait(Object.java:389)
+        at java.base@25.0.5.1/java.lang.Object.wait(Object.java:351)
+        at java.base@25.0.5.1/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:137)
+        at java.base@25.0.5.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:215)
+        at java.base@25.0.5.1/java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:165)
+
+"Signal Dispatcher" 
+   java.lang.Thread.State: RUNNABLE
+
+"Notification Thread" 
+   java.lang.Thread.State: RUNNABLE
+
+"Common-Cleaner" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/java.lang.Object.wait0(Native Method)
+        at java.base@25.0.5.1/java.lang.Object.wait(Object.java:389)
+        at java.base@25.0.5.1/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+        at java.base@25.0.5.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+        at java.base@25.0.5.1/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:146)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+        at java.base@25.0.5.1/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+"surefire-forkedjvm-stream-flusher" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"surefire-forkedjvm-command-thread" 
+   java.lang.Thread.State: RUNNABLE
+        at java.management@25.0.5.1/sun.management.ThreadImpl.getThreadInfo1(Native Method)
+        at java.management@25.0.5.1/sun.management.ThreadImpl.getThreadInfo(ThreadImpl.java:184)
+        at app//org.apache.maven.surefire.booter.ForkedBooter.generateThreadDump(ForkedBooter.java:602)
+        at app//org.apache.maven.surefire.booter.ForkedBooter.access$500(ForkedBooter.java:84)
+        at app//org.apache.maven.surefire.booter.ForkedBooter$2.update(ForkedBooter.java:326)
+        at app//org.apache.maven.surefire.booter.CommandReader$CommandRunnable.callListeners(CommandReader.java:357)
+        at app//org.apache.maven.surefire.booter.CommandReader$CommandRunnable.run(CommandReader.java:309)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"process reaper (pid 221)" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/java.lang.ProcessHandleImpl.waitForProcessExit0(Native Method)
+        at java.base@25.0.5.1/java.lang.ProcessHandleImpl$1.run(ProcessHandleImpl.java:147)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+        at java.base@25.0.5.1/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+"Attach Listener" 
+   java.lang.Thread.State: RUNNABLE
+
+"ForkJoinPool.commonPool-worker-1" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"ForkJoinPool.commonPool-worker-2" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"ForkJoinPool.commonPool-worker-3" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"ForkJoinPool.commonPool-worker-4" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"ForkJoinPool.commonPool-worker-7" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"ForkJoinPool.commonPool-worker-6" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"ForkJoinPool.commonPool-worker-5" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"Catalina-utility-1" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"Catalina-utility-2" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1161)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"container-0" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/java.lang.Thread.sleepNanos0(Native Method)
+        at java.base@25.0.5.1/java.lang.Thread.sleepNanos(Thread.java:509)
+        at java.base@25.0.5.1/java.lang.Thread.sleep(Thread.java:540)
+        at app//org.apache.catalina.core.StandardServer.await(StandardServer.java:522)
+        at app//org.springframework.boot.tomcat.TomcatWebServer$1.run(TomcatWebServer.java:216)
+
+"Cleaner-0" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/java.lang.Object.wait0(Native Method)
+        at java.base@25.0.5.1/java.lang.Object.wait(Object.java:389)
+        at java.base@25.0.5.1/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+        at java.base@25.0.5.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+        at java.base@25.0.5.1/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:146)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+        at java.base@25.0.5.1/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+"Ruby-0-JIT-1" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.poll(LinkedBlockingQueue.java:460)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1015)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"HttpClient-1-SelectorManager" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+        at platform/java.net.http@25.0.5.1/jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1338)
+
+"HttpClient-2-SelectorManager" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+        at platform/java.net.http@25.0.5.1/jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1338)
+
+"HttpClient-3-SelectorManager" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+        at platform/java.net.http@25.0.5.1/jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1338)
+
+"HttpClient-4-SelectorManager" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+        at platform/java.net.http@25.0.5.1/jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1338)
+
+"HttpClient-5-SelectorManager" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+        at platform/java.net.http@25.0.5.1/jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1338)
+
+"http-nio-127.0.0.1-auto-1-exec-1" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-exec-2" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-exec-3" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-exec-4" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-exec-5" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-exec-6" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-exec-7" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-exec-8" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-exec-9" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-exec-10" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-Poller" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+        at app//org.apache.tomcat.util.net.NioEndpoint$Poller.run(NioEndpoint.java:912)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-1-Acceptor" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.Net.accept(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.implAccept(ServerSocketChannelImpl.java:424)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java:391)
+        at app//org.apache.tomcat.util.net.NioEndpoint.serverSocketAccept(NioEndpoint.java:626)
+        at app//org.apache.tomcat.util.net.NioEndpoint.serverSocketAccept(NioEndpoint.java:71)
+        at app//org.apache.tomcat.util.net.Acceptor.run(Acceptor.java:145)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"Catalina-utility-1" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1161)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"Catalina-utility-2" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"container-1" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/java.lang.Thread.sleepNanos0(Native Method)
+        at java.base@25.0.5.1/java.lang.Thread.sleepNanos(Thread.java:509)
+        at java.base@25.0.5.1/java.lang.Thread.sleep(Thread.java:540)
+        at app//org.apache.catalina.core.StandardServer.await(StandardServer.java:522)
+        at app//org.springframework.boot.tomcat.TomcatWebServer$1.run(TomcatWebServer.java:216)
+
+"HttpClient-6-SelectorManager" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+        at platform/java.net.http@25.0.5.1/jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1338)
+
+"HttpClient-7-SelectorManager" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+        at platform/java.net.http@25.0.5.1/jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1338)
+
+"HttpClient-8-SelectorManager" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+        at platform/java.net.http@25.0.5.1/jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1338)
+
+"http-nio-127.0.0.1-auto-2-exec-1" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-exec-2" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-exec-3" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-exec-4" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-exec-5" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-exec-6" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-exec-7" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-exec-8" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-exec-9" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-exec-10" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:369)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:520)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:4364)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:4310)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1752)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:132)
+        at app//org.apache.tomcat.util.threads.TaskQueue.take(TaskQueue.java:32)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:889)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:936)
+        at app//org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:483)
+        at app//org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-Poller" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:142)
+        at app//org.apache.tomcat.util.net.NioEndpoint$Poller.run(NioEndpoint.java:912)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"http-nio-127.0.0.1-auto-2-Acceptor" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.Net.accept(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.implAccept(ServerSocketChannelImpl.java:424)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java:391)
+        at app//org.apache.tomcat.util.net.NioEndpoint.serverSocketAccept(NioEndpoint.java:626)
+        at app//org.apache.tomcat.util.net.NioEndpoint.serverSocketAccept(NioEndpoint.java:71)
+        at app//org.apache.tomcat.util.net.Acceptor.run(Acceptor.java:145)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp333154807-95" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:147)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector.nioSelect(ManagedSelector.java:181)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector.select(ManagedSelector.java:188)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$SelectorProducer.select(ManagedSelector.java:606)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$SelectorProducer.produce(ManagedSelector.java:542)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.produceTask(AdaptiveExecutionStrategy.java:455)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.tryProduce(AdaptiveExecutionStrategy.java:248)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.produce(AdaptiveExecutionStrategy.java:193)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$$Lambda/0x000000f002a189a8.run(Unknown Source)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp333154807-96" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:147)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector.nioSelect(ManagedSelector.java:181)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector.select(ManagedSelector.java:188)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$SelectorProducer.select(ManagedSelector.java:606)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$SelectorProducer.produce(ManagedSelector.java:542)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.produceTask(AdaptiveExecutionStrategy.java:455)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.tryProduce(AdaptiveExecutionStrategy.java:248)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.produce(AdaptiveExecutionStrategy.java:193)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$$Lambda/0x000000f002a189a8.run(Unknown Source)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp333154807-97-acceptor-0@1ed40d68-NetworkTrafficServerConnector@4b9ce18b{HTTP/1.1, (http/1.1, h2c)}{0.0.0.0:43465}" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.Net.accept(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.implAccept(ServerSocketChannelImpl.java:424)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java:391)
+        at app//wiremock.org.eclipse.jetty.server.ServerConnector.accept(ServerConnector.java:409)
+        at app//wiremock.org.eclipse.jetty.server.AbstractConnector$Acceptor.run(AbstractConnector.java:748)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp333154807-98-acceptor-1@4afd0a9d-NetworkTrafficServerConnector@4b9ce18b{HTTP/1.1, (http/1.1, h2c)}{0.0.0.0:43465}" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:223)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquire(AbstractQueuedSynchronizer.java:790)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquire(AbstractQueuedSynchronizer.java:1030)
+        at java.base@25.0.5.1/java.util.concurrent.locks.ReentrantLock$Sync.lock(ReentrantLock.java:154)
+        at java.base@25.0.5.1/java.util.concurrent.locks.ReentrantLock.lock(ReentrantLock.java:323)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java:384)
+        at app//wiremock.org.eclipse.jetty.server.ServerConnector.accept(ServerConnector.java:409)
+        at app//wiremock.org.eclipse.jetty.server.AbstractConnector$Acceptor.run(AbstractConnector.java:748)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp333154807-99-acceptor-2@5d8e8869-NetworkTrafficServerConnector@4b9ce18b{HTTP/1.1, (http/1.1, h2c)}{0.0.0.0:43465}" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:223)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquire(AbstractQueuedSynchronizer.java:790)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquire(AbstractQueuedSynchronizer.java:1030)
+        at java.base@25.0.5.1/java.util.concurrent.locks.ReentrantLock$Sync.lock(ReentrantLock.java:154)
+        at java.base@25.0.5.1/java.util.concurrent.locks.ReentrantLock.lock(ReentrantLock.java:323)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java:384)
+        at app//wiremock.org.eclipse.jetty.server.ServerConnector.accept(ServerConnector.java:409)
+        at app//wiremock.org.eclipse.jetty.server.AbstractConnector$Acceptor.run(AbstractConnector.java:748)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp333154807-100" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at app//wiremock.org.eclipse.jetty.util.BlockingArrayQueue.poll(BlockingArrayQueue.java:219)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.idleJobPoll(QueuedThreadPool.java:1124)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1141)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp333154807-101" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+        at java.base@25.0.5.1/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+        at java.base@25.0.5.1/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+        at java.base@25.0.5.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+        at app//wiremock.org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.reservedWait(ReservedThreadExecutor.java:325)
+        at app//wiremock.org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:401)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp333154807-102" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at app//wiremock.org.eclipse.jetty.util.BlockingArrayQueue.poll(BlockingArrayQueue.java:219)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.idleJobPoll(QueuedThreadPool.java:1124)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1141)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"Connector-Scheduler-4b9ce18b-1" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"Keep-Alive-Timer" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/java.lang.Thread.sleepNanos0(Native Method)
+        at java.base@25.0.5.1/java.lang.Thread.sleepNanos(Thread.java:509)
+        at java.base@25.0.5.1/java.lang.Thread.sleep(Thread.java:540)
+        at java.base@25.0.5.1/sun.net.www.http.KeepAliveCache.run(KeepAliveCache.java:224)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+        at java.base@25.0.5.1/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+"qtp1572726474-105" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:147)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector.nioSelect(ManagedSelector.java:181)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector.select(ManagedSelector.java:188)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$SelectorProducer.select(ManagedSelector.java:606)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$SelectorProducer.produce(ManagedSelector.java:542)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.produceTask(AdaptiveExecutionStrategy.java:455)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.tryProduce(AdaptiveExecutionStrategy.java:248)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.produce(AdaptiveExecutionStrategy.java:193)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$$Lambda/0x000000f002a189a8.run(Unknown Source)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp1572726474-106" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at app//wiremock.org.eclipse.jetty.util.BlockingArrayQueue.poll(BlockingArrayQueue.java:219)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.idleJobPoll(QueuedThreadPool.java:1124)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1141)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp1572726474-107-acceptor-0@6fe8f80f-NetworkTrafficServerConnector@2136feee{HTTP/1.1, (http/1.1, h2c)}{0.0.0.0:33529}" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.Net.accept(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.implAccept(ServerSocketChannelImpl.java:424)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java:391)
+        at app//wiremock.org.eclipse.jetty.server.ServerConnector.accept(ServerConnector.java:409)
+        at app//wiremock.org.eclipse.jetty.server.AbstractConnector$Acceptor.run(AbstractConnector.java:748)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp1572726474-108-acceptor-1@578de266-NetworkTrafficServerConnector@2136feee{HTTP/1.1, (http/1.1, h2c)}{0.0.0.0:33529}" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:223)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquire(AbstractQueuedSynchronizer.java:790)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquire(AbstractQueuedSynchronizer.java:1030)
+        at java.base@25.0.5.1/java.util.concurrent.locks.ReentrantLock$Sync.lock(ReentrantLock.java:154)
+        at java.base@25.0.5.1/java.util.concurrent.locks.ReentrantLock.lock(ReentrantLock.java:323)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java:384)
+        at app//wiremock.org.eclipse.jetty.server.ServerConnector.accept(ServerConnector.java:409)
+        at app//wiremock.org.eclipse.jetty.server.AbstractConnector$Acceptor.run(AbstractConnector.java:748)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp1572726474-109-acceptor-2@3fde2485-NetworkTrafficServerConnector@2136feee{HTTP/1.1, (http/1.1, h2c)}{0.0.0.0:33529}" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:223)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquire(AbstractQueuedSynchronizer.java:790)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquire(AbstractQueuedSynchronizer.java:1030)
+        at java.base@25.0.5.1/java.util.concurrent.locks.ReentrantLock$Sync.lock(ReentrantLock.java:154)
+        at java.base@25.0.5.1/java.util.concurrent.locks.ReentrantLock.lock(ReentrantLock.java:323)
+        at java.base@25.0.5.1/sun.nio.ch.ServerSocketChannelImpl.accept(ServerSocketChannelImpl.java:384)
+        at app//wiremock.org.eclipse.jetty.server.ServerConnector.accept(ServerConnector.java:409)
+        at app//wiremock.org.eclipse.jetty.server.AbstractConnector$Acceptor.run(AbstractConnector.java:748)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp1572726474-110" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:408)
+        at java.base@25.0.5.1/java.util.concurrent.LinkedTransferQueue$DualNode.await(LinkedTransferQueue.java:452)
+        at java.base@25.0.5.1/java.util.concurrent.SynchronousQueue$Transferer.xferLifo(SynchronousQueue.java:194)
+        at java.base@25.0.5.1/java.util.concurrent.SynchronousQueue.xfer(SynchronousQueue.java:235)
+        at java.base@25.0.5.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:338)
+        at app//wiremock.org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.reservedWait(ReservedThreadExecutor.java:325)
+        at app//wiremock.org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:401)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp1572726474-111" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/sun.nio.ch.EPoll.wait(Native Method)
+        at java.base@25.0.5.1/sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:117)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:130)
+        at java.base@25.0.5.1/sun.nio.ch.SelectorImpl.select(SelectorImpl.java:147)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector.nioSelect(ManagedSelector.java:181)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector.select(ManagedSelector.java:188)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$SelectorProducer.select(ManagedSelector.java:606)
+        at app//wiremock.org.eclipse.jetty.io.ManagedSelector$SelectorProducer.produce(ManagedSelector.java:542)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.produceTask(AdaptiveExecutionStrategy.java:455)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.tryProduce(AdaptiveExecutionStrategy.java:248)
+        at app//wiremock.org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.run(AdaptiveExecutionStrategy.java:199)
+        at app//wiremock.org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:411)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"qtp1572726474-112" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at app//wiremock.org.eclipse.jetty.util.BlockingArrayQueue.poll(BlockingArrayQueue.java:219)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.idleJobPoll(QueuedThreadPool.java:1124)
+        at app//wiremock.org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1141)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"Connector-Scheduler-2136feee-1" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:271)
+        at java.base@25.0.5.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1803)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1166)
+        at java.base@25.0.5.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:883)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1016)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1076)
+        at java.base@25.0.5.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+
+"VirtualThread-unblocker" 
+   java.lang.Thread.State: RUNNABLE
+        at java.base@25.0.5.1/java.lang.VirtualThread.takeVirtualThreadListToUnblock(Native Method)
+        at java.base@25.0.5.1/java.lang.VirtualThread.unblockVirtualThreads(VirtualThread.java:1519)
+        at java.base@25.0.5.1/java.lang.VirtualThread$$Lambda/0x000000f00275e910.run(Unknown Source)
+        at java.base@25.0.5.1/java.lang.Thread.runWith(Thread.java:1487)
+        at java.base@25.0.5.1/java.lang.Thread.run(Thread.java:1474)
+        at java.base@25.0.5.1/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:148)
+
+"ForkJoinPool-1-worker-1" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"ForkJoinPool-1-worker-2" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.vm.Continuation.run(Continuation.java:251)
+        at java.base@25.0.5.1/java.lang.VirtualThread.runContinuation(VirtualThread.java:297)
+        at java.base@25.0.5.1/java.lang.VirtualThread$$Lambda/0x000000f00275efe0.run(Unknown Source)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"ForkJoinPool-1-worker-3" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"ForkJoinPool-1-worker-4" 
+   java.lang.Thread.State: WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+"ForkJoinPool-1-worker-5" 
+   java.lang.Thread.State: TIMED_WAITING
+        at java.base@25.0.5.1/jdk.internal.misc.Unsafe.park(Native Method)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:2109)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.deactivate(ForkJoinPool.java:2063)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2027)
+        at java.base@25.0.5.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+
