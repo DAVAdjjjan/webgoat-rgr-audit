@@ -8,6 +8,7 @@ import static org.owasp.webgoat.container.assignments.AttackResultBuilder.failed
 import static org.owasp.webgoat.container.assignments.AttackResultBuilder.success;
 
 import com.thoughtworks.xstream.XStream;
+import com.thoughtworks.xstream.security.NoTypePermission;
 import org.apache.commons.lang3.StringUtils;
 import org.owasp.webgoat.container.assignments.AssignmentEndpoint;
 import org.owasp.webgoat.container.assignments.AssignmentHints;
@@ -23,6 +24,9 @@ public class VulnerableComponentsLesson implements AssignmentEndpoint {
 
   static XStream contactParser() {
     XStream xstream = new XStream();
+    // Deny everything, including the library defaults, then allow the single expected type
+    // (CWE-502)
+    xstream.addPermission(NoTypePermission.NONE);
     xstream.setClassLoader(Contact.class.getClassLoader());
     xstream.alias("contact", ContactImpl.class);
     xstream.allowTypes(new Class[] {ContactImpl.class});

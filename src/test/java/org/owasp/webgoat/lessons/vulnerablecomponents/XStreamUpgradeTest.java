@@ -11,6 +11,8 @@ import com.thoughtworks.xstream.XStream;
 import com.thoughtworks.xstream.security.ForbiddenClassException;
 import java.lang.module.ModuleDescriptor.Version;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 
 class XStreamUpgradeTest {
 
@@ -29,6 +31,14 @@ class XStreamUpgradeTest {
   void unknownClassIsRejected() {
     String xml = "<" + NotAllowed.class.getName().replace("$", "_-") + "/>";
 
+    assertThatThrownBy(() -> VulnerableComponentsLesson.contactParser().fromXML(xml))
+        .isInstanceOf(ForbiddenClassException.class);
+  }
+
+  /** Harmless values that XStream permits by default but a contact never needs at the top level. */
+  @ParameterizedTest
+  @ValueSource(strings = {"<list/>", "<map/>", "<string>text</string>", "<null/>"})
+  void defaultTypesOutsideAllowListAreRejected(String xml) {
     assertThatThrownBy(() -> VulnerableComponentsLesson.contactParser().fromXML(xml))
         .isInstanceOf(ForbiddenClassException.class);
   }
